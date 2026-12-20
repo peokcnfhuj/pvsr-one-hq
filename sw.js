@@ -1,4 +1,4 @@
-const CACHE = "pvsr-one-hq-v1";
+const CACHE = "pvsr-one-hq-v2";
 self.addEventListener("install", (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(["./", "./index.html", "./manifest.webmanifest"])));
   self.skipWaiting();
